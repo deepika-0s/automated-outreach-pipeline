@@ -1,0 +1,5 @@
+{"ts": "2026-06-06T02:25:38.109154+00:00", "level": "INFO", "logger": "ocean", "msg": "Ocean.io \u2192 finding companies similar to 'zomato.com' (limit=10)"}
+{"ts": "2026-06-06T02:25:38.109651+00:00", "level": "INFO", "logger": "ocean", "msg": "Ocean.io \u2192 2 similar companies found"}
+{"ts": "2026-06-06T02:25:38.112250+00:00", "level": "INFO", "logger": "brevo", "msg": "Brevo \u2192 [DRY RUN] sending 1 emails"}
+{"ts": "2026-06-06T02:25:38.112387+00:00", "level": "INFO", "logger": "brevo", "msg": "[DRY RUN] Would send \u2192 ceo@swiggy.com | Subject: Quick idea for Swiggy"}
+{"ts": "2026-06-06T02:25:38.112577+00:00", "level": "INFO", "logger": "brevo", "msg": "Brevo \u2192 batch complete: 1 sent, 0 failed"}
